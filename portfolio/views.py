@@ -16,9 +16,9 @@ def _get_portfolio_context():
             'role': 'Computer Science Student & Website / UI Designer',
             'school': 'Palawan State University',
             'program': 'Bachelor of Science in Computer Science',
-            'address': 'Panalingaan, Rizal, Palawan',
-            'email': 'roseveltbasal1@gmail.com',
-            'phone': '09121575295',
+            'address': 'Latud, Rizal, Palawan',
+            'email': 'ryanami321@gmail.com',
+            'phone': '09481159452',
             'focus': 'Website and UI Design',
         },
         'hobbies': [
