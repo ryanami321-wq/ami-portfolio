@@ -11,8 +11,8 @@ def _get_portfolio_context():
     return {
         'owner': {
             'brand': 'Ami.',
-            'first_name': 'Rosevelt',
-            'full_name': 'Rosevelt O. Basal',
+            'first_name': 'Ryan',
+            'full_name': 'Ryan S. Ami',
             'role': 'Computer Science Student & Website / UI Designer',
             'school': 'Palawan State University',
             'program': 'Bachelor of Science in Computer Science',

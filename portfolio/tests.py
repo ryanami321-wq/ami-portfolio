@@ -12,7 +12,7 @@ class PortfolioTests(TestCase):
         response = self.client.get(reverse('portfolio:home'))
         self.assertEqual(response.status_code, 200)
         html = response.content.decode('utf-8')
-        self.assertIn('Rosevelt', html)
+        self.assertIn('Ryan', html)
         self.assertIn('Palawan State University', html)
         self.assertIn('images/profile.jpg', html)
         self.assertIn('Figma', html)
